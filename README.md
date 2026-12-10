@@ -1,42 +1,30 @@
-<div align="center">
+<div align="center">Ankush Shukla
+Software Engineering · Systems · Infrastructure
 
-<img src="assets/editorial-profile.svg" alt="Ankush Shukla — Editorial Profile" width="100%">
+Building software, understanding how systems work, and making them work better.
 
+Portfolio · GitHub · Email
+</div>About
+I'm a postgraduate computer applications student at IITM, Janakpuri, with a background in computer applications from JIMS, Greater Noida.
+
+My interests sit close to the foundations of software: systems programming, embedded software, Linux, infrastructure, and the engineering behind reliable applications. I enjoy learning by building, experimenting, and understanding the trade-offs behind technical decisions.
+Selected work
+Project	What it is
+PredictiveOps	A home-server monitoring and forecasting project focused on host and container telemetry.
+Sorting Visualiser	A visual way to explore sorting algorithms and how they operate.
+FlappyPlot	A Flappy Bird-style game built with Matplotlib.
+
+
+More experiments and projects are available in my repositories.
+Areas I work with
+- Programming: C, C++, Python, Rust
+- Systems: Linux, operating systems, networking, system design
+- Infrastructure: Docker, self-hosting, monitoring and observability
+- Development: Git, backend development, databases
+Beyond code
+- Former Technical Head and Treasurer of the Bytecofe Society.
+- Winner of a solo hackathon.
+<div align="center">Build deliberately. Keep learning. Understand the system.
+
+<sub>ankushshukla.com</sub>
 </div>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-
-### SELECTED WORK
-
-**01 · [PredictiveOps](https://github.com/Ankush-Shukla/predictiveops)**  
-Host monitoring, observability and forecasting.
-
-**02 · [Sorting Visualiser](https://github.com/Ankush-Shukla/Sorting-Visualizer)**  
-A visual exploration of sorting algorithms.
-
-**03 · [FlappyPlot](https://github.com/Ankush-Shukla/FlappyPlot)**  
-A Flappy Bird-style game built with Matplotlib.
-
-    </td>
-    <td width="50%" valign="top">
-
-### WRITING
-
-**[Curse of Winning](https://www.ankushshukla.com/writing/fear-of-failure)**  
-Notes on ambition, expectations and failure.
-
-### ELSEWHERE
-
-[Website](https://ankushshukla.com) · [GitHub](https://github.com/Ankush-Shukla)
-
-[Email](mailto:ankuhshsukla200576@gmail.com)
-
-    </td>
-  </tr>
-</table>
-
----
-
-<p align="center"><sub>Systems · Software · Continuous learning</sub></p>
