@@ -1,64 +1,45 @@
-
-<table align="center" width="100%" cellpadding="14">
+<table align="center" border="0" width="100%" cellspacing="0" cellpadding="0">
   <tr>
-    <td bgcolor="#111111">
-      <strong><em>THE PROFILE</em></strong>
+    <td bgcolor="#111111" align="left" style="padding: 14px 28px;">
+      <strong style="color:#f6f1e7; font-family:Georgia, serif; font-style:italic; letter-spacing:2px;">THE PROFILE</strong>
     </td>
-    <td bgcolor="#111111" align="right">
-      <code>VOL.01 · 2026</code>
+    <td bgcolor="#111111" align="right" style="padding: 14px 28px;">
+      <code style="color:#f6f1e7;">VOL.01 · 2026</code>
     </td>
   </tr>
 </table>
 
-<table width="100%" cellpadding="20">
+<table align="center" border="0" width="100%" cellspacing="0" cellpadding="20">
   <tr>
     <td width="55%" valign="top">
 
-      <h1>A studio<br><em>of one.</em></h1>
+# A studio<br><em>of one.</em>
 
-      <p>
-        <strong>Ankush Shukla</strong>
-        · Systems Programming · Embedded Systems
-        · DevOps · System Design
-      </p>
+**Ankush Shukla** · Systems Programming | Embedded Systems | DevOps | System Design | C/C++ • Python • Rust • Linux<br>
+based in INDIA · available for select projects
 
-      <p>C/C++ · Python · Rust · Linux</p>
-
-      <p>Based in INDIA · Available for select projects</p>
-
-      <blockquote>
-        "He cracked liked that?" — <em>sidebar.io</em>
-      </blockquote>
+> "He cracked liked that?" — *sidebar.io*
 
     </td>
     <td width="45%" valign="top">
 
-      <h4>— SELECTED WORK</h4>
+###### — SELECTED WORK
 
-      <p>
-        01 · <a href="https://github.com/Ankush-Shukla/Sorting-Visualizer">Sorting Visualiser</a>
-      </p>
-      <p>
-        02 · <a href="https://github.com/Ankush-Shukla/FlappyPlot">FlappyPlot</a>
-      </p>
-      <p>
-        03 · <a href="https://github.com/Ankush-Shukla/predictiveops">PredictiveOps</a>
-      </p>
+01 · [Sorting visualiser](https://github.com/Ankush-Shukla/Sorting-Visualizer)<br>
+02 · [Simple flappy bird game using matplotlib](https://github.com/Ankush-Shukla/FlappyPlot)<br>
+03 · []()
 
-      <h4>— WRITING</h4>
+###### — WRITING
 
-      <p>
-        <a href="https://www.ankushshukla.com/writing/fear-of-failure">Curse of Winning</a>
-      </p>
+[Curse of winning](https://www.ankushshukla.com/writing/fear-of-failure)<br>
+[]()
 
     </td>
   </tr>
 </table>
 
-<hr>
+---
 
 <p align="center">
-  <code>ankushshukla.com</code>
-  ·
-  <code>ankushshukla200576@gmail.com</code>
+  <code>ankushshukla.com</code> · <code>@</code> · <code>ankuhshsukla200576@gmail.com</code>
 </p>
