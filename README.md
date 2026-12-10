@@ -1,38 +1,37 @@
-<table align="center" border="0" width="100%" cellspacing="0" cellpadding="0">
+<div align="center">
+
+<img src="assets/editorial-profile.svg" alt="Ankush Shukla — Editorial Profile" width="100%">
+
+</div>
+
+<table width="100%">
   <tr>
-    <td bgcolor="#111111" align="left" style="padding: 14px 28px;">
-      <strong style="color:#f6f1e7; font-family:Georgia, serif; font-style:italic; letter-spacing:2px;">THE PROFILE</strong>
-    </td>
-    <td bgcolor="#111111" align="right" style="padding: 14px 28px;">
-      <code style="color:#f6f1e7;">VOL.01 · 2026</code>
-    </td>
-  </tr>
-</table>
+    <td width="50%" valign="top">
 
-<table align="center" border="0" width="100%" cellspacing="0" cellpadding="20">
-  <tr>
-    <td width="55%" valign="top">
+### SELECTED WORK
 
-# A studio<br><em>of one.</em>
+**01 · [PredictiveOps](https://github.com/Ankush-Shukla/predictiveops)**  
+Host monitoring, observability and forecasting.
 
-**Ankush Shukla** · Systems Programming | Embedded Systems | DevOps | System Design | C/C++ • Python • Rust • Linux<br>
-based in INDIA · available for select projects
+**02 · [Sorting Visualiser](https://github.com/Ankush-Shukla/Sorting-Visualizer)**  
+A visual exploration of sorting algorithms.
 
-> "He cracked liked that?" — *sidebar.io*
+**03 · [FlappyPlot](https://github.com/Ankush-Shukla/FlappyPlot)**  
+A Flappy Bird-style game built with Matplotlib.
 
     </td>
-    <td width="45%" valign="top">
+    <td width="50%" valign="top">
 
-###### — SELECTED WORK
+### WRITING
 
-01 · [Sorting visualiser](https://github.com/Ankush-Shukla/Sorting-Visualizer)<br>
-02 · [Simple flappy bird game using matplotlib](https://github.com/Ankush-Shukla/FlappyPlot)<br>
-03 · []()
+**[Curse of Winning](https://www.ankushshukla.com/writing/fear-of-failure)**  
+Notes on ambition, expectations and failure.
 
-###### — WRITING
+### ELSEWHERE
 
-[Curse of winning](https://www.ankushshukla.com/writing/fear-of-failure)<br>
-[]()
+[Website](https://ankushshukla.com) · [GitHub](https://github.com/Ankush-Shukla)
+
+[Email](mailto:ankuhshsukla200576@gmail.com)
 
     </td>
   </tr>
@@ -40,6 +39,4 @@ based in INDIA · available for select projects
 
 ---
 
-<p align="center">
-  <code>ankushshukla.com</code> · <code>@</code> · <code>ankuhshsukla200576@gmail.com</code>
-</p>
+<p align="center"><sub>Systems · Software · Continuous learning</sub></p>
